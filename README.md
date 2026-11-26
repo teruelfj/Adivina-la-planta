@@ -1,6 +1,7 @@
 # Adivina-la-plantaAdivina la Planta 🌿
 
 Aplicación web educativa para aprender e identificar especies vegetales a partir de fotografías. El proyecto está pensado para prácticas de Botánica, Dasonomía, Jardinería, Ciencias Ambientales y asignaturas relacionadas con la identificación de flora.
+
 ---
 ## Características
 - Dos colecciones independientes de especies (Prueba 1 y Prueba 2).
