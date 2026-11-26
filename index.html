@@ -22,6 +22,18 @@
       <h2>Configura la partida</h2>
 
       <fieldset>
+        <legend>Prueba</legend>
+        <label class="opcion-radio">
+          <input type="radio" name="prueba" value="prueba1" checked>
+          Prueba 1 — Especies originales (frondosas y arbustos)
+        </label>
+        <label class="opcion-radio">
+          <input type="radio" name="prueba" value="prueba2">
+          Prueba 2 — Coníferas (Pinaceae, Cupressaceae, Taxaceae)
+        </label>
+      </fieldset>
+
+      <fieldset>
         <legend>Modo de respuesta</legend>
         <label class="opcion-radio"><input type="radio" name="modo" value="test" checked> Test (4 opciones)</label>
         <label class="opcion-radio"><input type="radio" name="modo" value="escribir"> Escribir el nombre</label>
@@ -36,7 +48,7 @@
         <legend>Número de preguntas</legend>
         <label class="opcion-radio"><input type="radio" name="cantidad" value="10" checked> 10</label>
         <label class="opcion-radio"><input type="radio" name="cantidad" value="20"> 20</label>
-        <label class="opcion-radio"><input type="radio" name="cantidad" value="0"> Todas las plantas</label>
+        <label class="opcion-radio"><input type="radio" name="cantidad" value="0"> Todas (<span id="total-disponibles">20</span>)</label>
       </fieldset>
 
       <fieldset>
@@ -66,7 +78,7 @@
       <div id="zona-test" class="opciones"></div>
 
       <form id="zona-escribir" class="escribir oculto" autocomplete="off">
-        <input id="entrada" type="text" placeholder="Nombre científico (p. ej. Quercus ilex)" autocapitalize="off" spellcheck="false">
+        <input id="entrada" type="text" placeholder="Nombre científico (p. ej. Pinus sylvestris)" autocapitalize="off" spellcheck="false">
         <button type="submit" class="btn principal">Comprobar</button>
       </form>
 

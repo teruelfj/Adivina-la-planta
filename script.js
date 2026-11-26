@@ -11,44 +11,205 @@
    ========================================================= */
 
 const CARPETA_IMG = "img";
-const EXTENSIONES = ["jpg", "jpeg", "png", "webp", "JPG", "JPEG", "PNG"];
+const EXTENSIONES = ["jpg", "jpeg", "png", "webp", "jfif", "avif", "JPG", "JPEG", "PNG", "WEBP"];
 const SEPARADORES = [" ", "_", "", "-"];
 const MAX_IMAGENES = 30;
 
 /* `archivo`: nombre base del fichero si difiere del nombre.
    `alias`: otras respuestas válidas en modo escribir. */
-const PLANTAS = [
-  { familia: "Cupresáceas", nombre: "Thuja orientalis" },
-  { familia: "Cupresáceas", nombre: "Thuja occidentalis" },
-  { familia: "Cupresáceas", nombre: "Juniperus oxycedrus" },
-  { familia: "Cupresáceas", nombre: "Juniperus phoenicea" },
+const PRUEBAS = {
+  prueba1: {
+    titulo: "Prueba 1",
+    plantas: [
+      { familia: "Cupresáceas", nombre: "Thuja orientalis" },
+      { familia: "Cupresáceas", nombre: "Thuja occidentalis" },
+      { familia: "Cupresáceas", nombre: "Juniperus oxycedrus" },
+      { familia: "Cupresáceas", nombre: "Juniperus phoenicea" },
 
-  { familia: "Fagáceas", nombre: "Quercus coccifera" },
-  { familia: "Fagáceas", nombre: "Quercus ilex" },
+      { familia: "Fagáceas", nombre: "Quercus coccifera" },
+      { familia: "Fagáceas", nombre: "Quercus ilex" },
 
-  { familia: "Rosáceas", nombre: "Prunus spinosa" },
-  { familia: "Rosáceas", nombre: "Crataegus monogyna" },
-  { familia: "Rosáceas", nombre: "Amelanchier ovalis" },
+      { familia: "Rosáceas", nombre: "Prunus spinosa" },
+      { familia: "Rosáceas", nombre: "Crataegus monogyna" },
+      { familia: "Rosáceas", nombre: "Amelanchier ovalis" },
 
-  { familia: "Caprifoliáceas (Adoxáceas)", nombre: "Viburnum tinus" },
-  { familia: "Asparagáceas", nombre: "Ruscus aculeatus" },
-  { familia: "Buxáceas", nombre: "Buxus sempervirens" },
-  { familia: "Cistáceas", nombre: "Cistus laurifolius" },
-  { familia: "Ramnáceas", nombre: "Rhamnus alaternus" },
-  { familia: "Aceráceas", nombre: "Acer monspessulanum" },
-  { familia: "Oleáceas", nombre: "Fraxinus angustifolia" },
-  { familia: "Tiliáceas", nombre: "Tilia platyphyllos" },
-  { familia: "Fabáceas o Leguminosas", nombre: "Retama sphaerocarpa" },
+      { familia: "Caprifoliáceas (Adoxáceas)", nombre: "Viburnum tinus" },
+      { familia: "Asparagáceas", nombre: "Ruscus aculeatus" },
+      { familia: "Buxáceas", nombre: "Buxus sempervirens" },
+      { familia: "Cistáceas", nombre: "Cistus laurifolius" },
+      { familia: "Ramnáceas", nombre: "Rhamnus alaternus" },
+      { familia: "Aceráceas", nombre: "Acer monspessulanum" },
+      { familia: "Oleáceas", nombre: "Fraxinus angustifolia" },
+      { familia: "Tiliáceas", nombre: "Tilia platyphyllos" },
+      { familia: "Fabáceas o Leguminosas", nombre: "Retama sphaerocarpa" },
 
-  // Si tus fotos se llaman "Berberis sp", cambia `archivo` a "Berberis sp"
-  { familia: "Berberidáceas", nombre: "Berberis thunbergii", archivo: "Berberis thunbergii",
-    mostrar: "Berberis sp. (Berberis thunbergii)", alias: ["Berberis sp", "Berberis"] },
+      // Si tus fotos se llaman "Berberis sp", cambia `archivo` a "Berberis sp"
+      {
+        familia: "Berberidáceas",
+        nombre: "Berberis thunbergii",
+        archivo: "Berberis thunbergii",
+        mostrar: "Berberis sp. (Berberis thunbergii)",
+        alias: ["Berberis sp", "Berberis"]
+      },
 
-  { familia: "Ericáceas", nombre: "Arbutus unedo" }
-];
+      { familia: "Ericáceas", nombre: "Arbutus unedo" }
+    ]
+  },
+
+  prueba2: {
+    titulo: "Prueba 2",
+    plantas: [
+      // Pinaceae - Género Abies
+      {
+        familia: "Pinaceae",
+        nombre: "Abies alba",
+        alias: ["abeto blanco"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Abies pinsapo",
+        alias: ["pinsapo"]
+      },
+
+      // Pinaceae - Género Pinus
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus halepensis",
+        alias: ["pino carrasco", "pino de alepo", "pino carrasqueno", "pino carrasqueño", "pino blanquillo"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus pinaster",
+        alias: ["pino resinero", "pino rodeno", "pino maritimo", "pino marítimo", "pino negral"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus pinea",
+        alias: ["pino pinonero", "pino piñonero", "pino doncel", "pino real", "pino manso"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus uncinata",
+        alias: ["pino negro", "moro"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus nigra",
+        mostrar: "Pinus nigra (P. laricio)",
+        alias: ["Pinus laricio", "Pinus nigra subsp. salzmannia", "pino laricio", "pino salgareno", "pino salgareño", "pino negral"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus sylvestris",
+        alias: ["pino silvestre", "pino rojo", "pino albar", "pino de valsain", "pino de Valsaín"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus canariensis",
+        alias: ["pino canario"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus radiata",
+        alias: ["pino de monterrey"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus wallichiana"
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus ponderosa"
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Pinus mugo"
+      },
+
+      // Pinaceae - Género Picea
+      {
+        familia: "Pinaceae",
+        nombre: "Picea abies"
+      },
+
+      // Pinaceae - Género Pseudotsuga
+      {
+        familia: "Pinaceae",
+        nombre: "Pseudotsuga menziesii",
+        alias: ["pino de oregon", "pino de Oregón", "abeto de douglas", "abeto de Douglas"]
+      },
+
+      // Pinaceae - Género Cedrus
+      {
+        familia: "Pinaceae",
+        nombre: "Cedrus atlantica",
+        alias: ["cedro del atlas"]
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Cedrus libani"
+      },
+      {
+        familia: "Pinaceae",
+        nombre: "Cedrus deodara",
+        alias: ["cedro del himalaya"]
+      },
+
+      // Cupressaceae - Género Tetraclinis
+      {
+        familia: "Cupressaceae",
+        nombre: "Tetraclinis articulata"
+      },
+
+      // Cupressaceae - Género Juniperus
+      {
+        familia: "Cupressaceae",
+        nombre: "Juniperus phoenicea",
+        alias: ["sabina mora"]
+      },
+      {
+        familia: "Cupressaceae",
+        nombre: "Juniperus thurifera",
+        alias: ["sabina albar"]
+      },
+      {
+        familia: "Cupressaceae",
+        nombre: "Juniperus oxycedrus",
+        alias: ["enebro de la miera"]
+      },
+      {
+        familia: "Cupressaceae",
+        nombre: "Juniperus communis",
+        alias: ["enebro comun", "enebro común"]
+      },
+
+      // Cupressaceae - Género Cupressus
+      {
+        familia: "Cupressaceae",
+        nombre: "Cupressus sempervirens",
+        alias: ["cipres comun", "ciprés común"]
+      },
+      {
+        familia: "Cupressaceae",
+        nombre: "Cupressus arizonica",
+        alias: ["azulado norteamericano"]
+      },
+
+      // Taxaceae - Género Taxus
+      {
+        familia: "Taxaceae",
+        nombre: "Taxus baccata",
+        alias: ["tejo"]
+      }
+    ]
+  }
+};
 
 /* ---------- Utilidades ---------- */
 const $ = (id) => document.getElementById(id);
+const getPruebaId = () => document.querySelector('input[name="prueba"]:checked').value;
+const getPlantasPrueba = (pruebaId = getPruebaId()) => PRUEBAS[pruebaId].plantas;
+
 const barajar = (arr) => {
   const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
@@ -85,7 +246,7 @@ function probar(url) {
     const img = new Image();
     img.onload = () => res(true);
     img.onerror = () => res(false);
-    img.src = url;
+    img.src = encodeURI(url);
   });
 }
 
@@ -105,30 +266,37 @@ async function recolectar(base, ext, sep) {
   return encontradas;
 }
 
-async function detectarImagenes(p) {
-  if (cacheImagenes.has(p.nombre)) return cacheImagenes.get(p.nombre);
+async function detectarImagenes(p, pruebaId = getPruebaId()) {
+  const claveCache = `${pruebaId}:${p.nombre}`;
+  if (cacheImagenes.has(claveCache)) return cacheImagenes.get(claveCache);
 
   const archivo = p.archivo || p.nombre;
-  const bases = [archivo, archivo.replace(/ /g, "_")];
+  const bases = [...new Set([archivo, archivo.replace(/ /g, "_")])];
 
   // Combinaciones; la que funcionó antes va primero
   let combos = [];
   for (const ext of EXTENSIONES)
-    for (const g of [false, true])
-      for (const sep of SEPARADORES) combos.push({ ext, sep, guiones: g });
-  if (patronPreferido) {
-    combos = [patronPreferido, ...combos.filter(
-      (c) => !(c.ext === patronPreferido.ext && c.sep === patronPreferido.sep && c.guiones === patronPreferido.guiones))];
+    for (let idx = 0; idx < bases.length; idx++)
+      for (const sep of SEPARADORES) combos.push({ ext, sep, baseIdx: idx });
+
+  if (patronPreferido && patronPreferido.baseIdx < bases.length) {
+    combos = [
+      patronPreferido,
+      ...combos.filter(
+        (c) => !(c.ext === patronPreferido.ext && c.sep === patronPreferido.sep && c.baseIdx === patronPreferido.baseIdx)
+      )
+    ];
   }
 
   let resultado = [];
   for (const c of combos) {
-    const base = c.guiones ? bases[1] : bases[0];
-    if (c.guiones && bases[0] === bases[1]) continue;
-    resultado = await recolectar(base, c.ext, c.sep);
-    if (resultado.length) { patronPreferido = c; break; }
+    resultado = await recolectar(bases[c.baseIdx], c.ext, c.sep);
+    if (resultado.length) {
+      patronPreferido = c;
+      break;
+    }
   }
-  cacheImagenes.set(p.nombre, resultado);
+  cacheImagenes.set(claveCache, resultado);
   return resultado;
 }
 
@@ -137,6 +305,7 @@ let estado = null;
 
 function nuevoEstado() {
   return {
+    pruebaId: "prueba1",
     cola: [], indice: 0, puntos: 0, aciertos: 0, racha: 0,
     fallos: [], modo: "test", estricto: false, total: 0,
     imgs: [], imgIdx: 0, nivelPista: 0, respondida: false, actual: null
@@ -145,19 +314,29 @@ function nuevoEstado() {
 
 /* ---------- Inicio ---------- */
 function cargarFiltro() {
+  const pruebaId = getPruebaId();
+  const plantas = getPlantasPrueba(pruebaId);
   const sel = $("filtro-familia");
-  const familias = [...new Set(PLANTAS.map((p) => p.familia))];
+  const familias = [...new Set(plantas.map((p) => p.familia))];
   sel.innerHTML = `<option value="">Todas las familias</option>` +
     familias.map((f) => `<option>${f}</option>`).join("");
+  if ($("total-disponibles")) {
+    $("total-disponibles").textContent = plantas.length;
+  }
 }
 
 async function empezar() {
+  const pruebaId = getPruebaId();
+  const plantas = getPlantasPrueba(pruebaId);
   const modo = document.querySelector('input[name="modo"]:checked').value;
   const cantidad = parseInt(document.querySelector('input[name="cantidad"]:checked').value, 10);
   const familia = $("filtro-familia").value;
 
-  let pool = PLANTAS.filter((p) => !familia || p.familia === familia);
-  if (modo === "test" && PLANTAS.length < 4) { alert("Hacen falta al menos 4 plantas."); return; }
+  const pool = plantas.filter((p) => !familia || p.familia === familia);
+  if (modo === "test" && pool.length < 4) {
+    alert("Hacen falta al menos 4 plantas en esta selección para jugar en modo test.");
+    return;
+  }
 
   $("btn-empezar").disabled = true;
   $("btn-empezar").textContent = "Buscando imágenes…";
@@ -167,7 +346,7 @@ async function empezar() {
   const conImagen = [];
   const sinImagen = [];
   for (const p of pool) {
-    const imgs = await detectarImagenes(p);
+    const imgs = await detectarImagenes(p, pruebaId);
     (imgs.length ? conImagen : sinImagen).push(p);
   }
 
@@ -177,19 +356,23 @@ async function empezar() {
   if (!conImagen.length) {
     const av = $("aviso-inicio");
     av.textContent = `No he encontrado ninguna imagen en la carpeta "${CARPETA_IMG}/". ` +
-      `Comprueba que existe, que los archivos se llaman como la planta (p. ej. "Quercus ilex 1.jpg") ` +
+      `Comprueba que existe, que los archivos se llaman como la planta (p. ej. "Pinus sylvestris 1.jpg") ` +
       `y que abres la web con un servidor local (no con file://).`;
     av.classList.remove("oculto");
     return;
   }
   if (sinImagen.length) {
     const av = $("aviso-inicio");
-    av.textContent = "Sin imágenes (excluidas): " + sinImagen.map(etiqueta).join(", ");
+    const detalleSinImg = sinImagen
+      .map((p) => `${etiqueta(p)} [buscado: "${p.archivo || p.nombre}"]`)
+      .join(", ");
+    av.textContent = `Sin imágenes (${sinImagen.length} excluidas de ${pool.length}): ${detalleSinImg}`;
     av.classList.remove("oculto");
     console.warn("Plantas sin imágenes:", sinImagen.map((p) => p.nombre));
   }
 
   estado = nuevoEstado();
+  estado.pruebaId = pruebaId;
   estado.modo = modo;
   estado.estricto = modo === "escribir" && $("estricto").checked;
   let cola = barajar(conImagen);
@@ -210,7 +393,7 @@ function mostrarPregunta() {
   const e = estado;
   const p = e.cola[e.indice];
   e.actual = p;
-  e.imgs = cacheImagenes.get(p.nombre);
+  e.imgs = cacheImagenes.get(`${e.pruebaId}:${p.nombre}`);
   e.imgIdx = 0;
   e.nivelPista = 0;
   e.respondida = false;
@@ -246,7 +429,7 @@ function mostrarImagen() {
   $("cargando").classList.remove("oculto");
   img.onload = () => $("cargando").classList.add("oculto");
   img.onerror = () => { $("cargando").textContent = "No se pudo cargar la imagen"; };
-  img.src = e.imgs[e.imgIdx];
+  img.src = encodeURI(e.imgs[e.imgIdx]);
 
   const multiple = e.imgs.length > 1;
   $("btn-prev").classList.toggle("oculto", !multiple);
@@ -271,8 +454,9 @@ function cambiarImagen(delta) {
 }
 
 function montarOpciones(p) {
+  const plantas = getPlantasPrueba(estado.pruebaId);
   const genero = p.nombre.split(" ")[0];
-  const otras = PLANTAS.filter((x) => x.nombre !== p.nombre);
+  const otras = plantas.filter((x) => x.nombre !== p.nombre);
   const mismas = barajar(otras.filter((x) => x.familia === p.familia || x.nombre.startsWith(genero)));
   const resto = barajar(otras.filter((x) => !mismas.includes(x)));
   const distractores = [...mismas.slice(0, 1), ...resto].slice(0, 3);
@@ -449,6 +633,10 @@ function actualizarCajaEstricto() {
   $("caja-estricto").classList.toggle("oculto", !escribir);
 }
 document.querySelectorAll('input[name="modo"]').forEach((r) => r.addEventListener("change", actualizarCajaEstricto));
+document.querySelectorAll('input[name="prueba"]').forEach((r) => r.addEventListener("change", () => {
+  cargarFiltro();
+  $("aviso-inicio").classList.add("oculto");
+}));
 
 cargarFiltro();
 actualizarCajaEstricto();
