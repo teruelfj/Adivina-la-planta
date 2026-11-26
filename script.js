@@ -108,23 +108,23 @@ const PRUEBAS = {
         nombre: "Pinus canariensis",
         alias: ["pino canario"]
       },
-      {
-        familia: "Pinaceae",
-        nombre: "Pinus radiata",
-        alias: ["pino de monterrey"]
-      },
-      {
-        familia: "Pinaceae",
-        nombre: "Pinus wallichiana"
-      },
-      {
-        familia: "Pinaceae",
-        nombre: "Pinus ponderosa"
-      },
-      {
-        familia: "Pinaceae",
-        nombre: "Pinus mugo"
-      },
+      //{
+      //  familia: "Pinaceae",
+      //  nombre: "Pinus radiata",
+      //  alias: ["pino de monterrey"]
+      //},
+      //{
+      //  familia: "Pinaceae",
+      //  nombre: "Pinus wallichiana"
+      //},
+      //{
+      //  familia: "Pinaceae",
+      //  nombre: "Pinus ponderosa"
+      //},
+      //{
+      //  familia: "Pinaceae",
+      //  nombre: "Pinus mugo"
+      //},
 
       // Pinaceae - Género Picea
       {
