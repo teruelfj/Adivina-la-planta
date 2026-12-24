@@ -202,7 +202,233 @@ const PRUEBAS = {
         alias: ["tejo"]
       }
     ]
-  }
+  },
+  prueba3:{
+        titulo: "Prueba 2",
+    plantas: [
+      // Fagaceae - Género Fagus
+      {
+        familia: "Fagaceae",
+        nombre: "Fagus sylvatica",
+        alias: ["haya común"]        
+      },
+// Fagaceae - Género Castanea
+      {
+        familia: "Fagaceae",
+        nombre: "Castanea sativa",
+        alias: ["castaño"]        
+      },
+// Fagaceae - Género Quercus
+      // perenne
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus coccifera",
+        alias: ["coscoja"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus ilex",
+        alias: ["encina", "carrasca"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus suber",
+        alias: ["alcornoque"]        
+      },
+      // caduco
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus robur",
+        alias: ["roble común", "carballo"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus petraea",
+        alias: ["roble albar"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus cerris",
+        alias: ["roble turco", "roble cabelludo"]        
+      },
+      // marcescentes
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus canariensis",
+        alias: ["quejigo andaluz", "roble andaluz", "quejigo moruno"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus faginea",
+        alias: ["quejigo", "roble carrasqueño", "rebollo"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus humilis",
+        alias: ["roble", "roble pubescente"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus pyrenaica",
+        alias: ["melojo", "roble negral", "rebollo"]        
+      },
+      {
+        familia: "Fagaceae",
+        nombre: "Quercus rubra",
+        alias: ["roble americano", "roble rojo"]        
+      },
+// Oleaceae - Género Olea
+      {
+        familia: "Oleaceae",
+        nombre: "Olea europea",
+        alias: ["olivo"]        
+      },
+// Oleaceae - Género Fraxinus
+      {
+        familia: "Oleaceae",
+        nombre: "Fraxinus angustifolia",
+        alias: ["fresno de hoja estrecha"]        
+      },
+      {
+        familia: "Oleaceae",
+        nombre: "Fraxinus excelsior",
+        alias: ["fresno de hoja ancha", "fresno común"]        
+      },
+      {
+        familia: "Oleaceae",
+        nombre: "Fraxinus ornus",
+        alias: ["fresno de olor"]        
+      },
+// Oleaceae - Género Phillyrea
+      {
+        familia: "Oleaceae",
+        nombre: "Phillyrea latifolia",
+        alias: ["arbolillo", "agracejo"]        
+      },
+      {
+        familia: "Oleaceae",
+        nombre: "Phillyrea angustifolia",
+        alias: ["arbusto olivilla"]        
+      },
+// Oleaceae - Género Jasminum
+      {
+        familia: "Oleaceae",
+        nombre: "Jasminum fruticans",
+        alias: ["jazmín silvestre"]        
+      },
+// Oleaceae - Género Syringa
+      {
+        familia: "Oleaceae",
+        nombre: "Syringa vulgaris",
+        alias: ["lilo"]        
+      },
+// Salicaceae - Género Populus
+      {
+        familia: "Salicaceae",
+        nombre: "Populus nigra",
+        alias: ["álamo negro"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Populus tremula",
+        alias: ["álamo temblón"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Populus alba",
+        alias: ["álamo blanco"]        
+      },
+// Salicaceae - Género Salix
+      {
+        familia: "Salicaceae",
+        nombre: "Salix purpurea",
+        alias: ["sarga fina"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix triandra",
+        alias: ["sarga"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix alba",
+        alias: ["sauce blanco"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix fragilis",
+        alias: ["mimbrera"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix eleagnos",
+        alias: ["sarga negra"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix atrocinerea",
+        alias: ["sauce"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix salviifolia",
+        alias: ["bardaguera blanca"]        
+      },
+      {
+        familia: "Salicaceae",
+        nombre: "Salix babylonica",
+        alias: ["sauce llorón"]        
+      },
+// Betulaceae - Género Betula
+      {
+        familia: "Betulaceae",
+        nombre: "Betula alba",
+        alias: ["abedul"]        
+      },
+// Betulaceae - Género Betula
+      {
+        familia: "Betulaceae",
+        nombre: "Alnus glutinosa",
+        alias: ["aliso"]        
+      },
+// Betulaceae - Género Corylus
+      {
+        familia: "Betulaceae",
+        nombre: "Corylus avellana",
+        alias: ["avellano"]        
+      },
+// Betulaceae - Género Carpinus
+      {
+        familia: "Betulaceae",
+        nombre: "Carpinus betulus",
+        alias: ["carpe"]        
+      },
+// Juglandaceae - Género Juglans
+      {
+        familia: "Juglandaceae",
+        nombre: "Juglans regia",
+        alias: ["nogal común", "nogal europeo", "nogal español"]        
+      },
+// Myrtaceae - Género Eucalyptus
+      {
+        familia: "Myrtaceae",
+        nombre: "Eucalyptus globulus",
+        alias: ["eucalipto blanco"]        
+      },
+      {
+        familia: "Myrtaceae",
+        nombre: "Eucalyptus camaldulensis",
+        alias: ["eucalipto rojo"]        
+      },
+// Myrtaceae - Género Myrtus
+      {
+        familia: "Myrtaceae",
+        nombre: "Myrtus communis",
+        alias: ["mirto", "arrayán"]        
+      }
+    ]
+    
+  } 
 };
 
 /* ---------- Utilidades ---------- */
