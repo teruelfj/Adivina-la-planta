@@ -493,7 +493,6 @@ const PRUEBAS = {
         alias: ["madroño"]        
       }
     ]
-    
   } 
 };
 
