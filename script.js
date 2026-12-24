@@ -11,7 +11,7 @@
    ========================================================= */
 
 const CARPETA_IMG = "img";
-const EXTENSIONES = ["jpg", "jpeg", "png", "webp", "jfif", "avif", "JPG", "JPEG", "PNG", "WEBP"];
+const EXTENSIONES = ["webp"];
 const SEPARADORES = [" ", "_", "", "-"];
 const MAX_IMAGENES = 30;
 
