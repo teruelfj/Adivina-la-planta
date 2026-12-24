@@ -425,6 +425,72 @@ const PRUEBAS = {
         familia: "Myrtaceae",
         nombre: "Myrtus communis",
         alias: ["mirto", "arrayán"]        
+      },
+      // Cistaceae - Género Cistus
+      {
+        familia: "Cistaceae",
+        nombre: "Cistus ladanifer",
+        alias: ["jara pringosa"]        
+      },
+// Fabaceae - Género Retama
+      {
+        familia: "Fabaceae",
+        nombre: "Retama sphaerocarpa",
+        alias: ["retama"]        
+      },
+// Fabaceae - Género Medicago
+      {
+        familia: "Fabaceae",
+        nombre: "Medicago Sativa",
+        alias: ["alfalfa"]        
+      },
+// Fabaceae - Género Vicia
+      {
+        familia: "Fabaceae",
+        nombre: "Vicia Sativa",
+        alias: ["veza"]        
+      },
+// Fabaceae - Género Trifolium
+      {
+        familia: "Fabaceae",
+        nombre: "Trifolium pratense",
+        alias: ["trébol violeta"]        
+      },
+// Lamiaceae - Género Salvia
+      {
+        familia: "Lamiaceae",
+        nombre: "Salvia officinalis",
+        alias: ["salvia"]        
+      },
+// Lamiaceae - Género Rosmarinus
+      {
+        familia: "Lamiaceae",
+        nombre: "Rosmarinus officinalis",
+        alias: ["romero"]        
+      },
+// Lamiaceae - Género Thymus
+      {
+        familia: "Lamiaceae",
+        nombre: "Thymus vulgaris",
+        alias: ["tomillo"]        
+      },
+// Ericaceae - Género Erica
+      {
+        familia: "Ericaceae",
+        nombre: "Erica arborea",
+        alias: ["brezo"]        
+      },
+// Ericaceae - Género Vaccinium
+      {
+        familia: "Ericaceae",
+        nombre: "Vaccinium myrtillus",
+        alias: ["arándano"]        
+      },
+// Ericaceae - Género Arbutus
+      {
+        familia: "Ericaceae",
+        nombre: "Arbutus unedo",
+        alias: ["madroño"]        
       }
     ]
     
